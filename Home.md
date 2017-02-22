@@ -227,6 +227,24 @@ for i in reversed(range(1, 10, 2)):
 </pre>
 
 
+### 線形検索
+<pre>
+# input: 2
+# list: [9, 6, 7, 8, 2, 4, 3, 0, 1, 5]
+# output: 4
+import random
+
+items = [i for i in range(10)]
+random.shuffle(items)
+print(items)
+
+s = int(input())
+
+for i, v in enumerate(items):
+    if s == v:
+        print(i)
+        break
+</pre>
 
 
 
