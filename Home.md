@@ -45,8 +45,24 @@ print(word[2:])  # thon
 
 ##配列（リスト）
 
+<pre>
+squares = [1, 4, 9, 16, 25]
+print(squares[0]) #1
+</pre>
 
+###スライス表記
+<pre>
+print(squares[-1]) #25
+print(squares[-3]) #9
+</pre>
 
+###新しいリスト返す
+<pre>
+print(squares[:]) #[1, 4, 9, 16, 25]
+</pre>
 
-
-
+###連結
+<pre>
+print(squares + [36, 49, 64, 81, 100]) #[1, 4, 9, 16, 25, 36, 49, 64, 81, 100]
+print(squares) #[1, 4, 9, 16, 25]
+</pre>
