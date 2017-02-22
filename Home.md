@@ -76,3 +76,77 @@ print(x) # [['a', 'b', 'c'], [1, 2, 3]]
 print(x[0]) # ['a', 'b', 'c']
 print(x[0][1]) #'b'
 </pre>
+
+
+##ディクショナリ mutable
+
+###追加
+<pre>
+tel = {'jack': 4098, 'sape': 4139}
+tel['davis'] = 4127
+print(tel) # {'jack': 4098, 'sape': 4139, 'davis': 4127}
+</pre>
+
+###削除
+<pre>
+del tel['sape']
+print(tel) # {'jack': 4098, 'davis': 4127}
+</pre>
+
+###キーだけ取得
+<pre>
+keys = list(tel.keys())
+print(keys) # ['jack', 'davis']
+</pre>
+
+###ソートしたキー取得
+<pre>
+sorts = sorted(tel.keys())
+print(sorts) # ['davis', 'jack']
+</pre>
+
+###キーが存在するか
+<pre>
+is_contained = 'davis' in tel
+print(is_Contained) # True
+</pre>
+
+###キーが存在しないか
+<pre>
+is_not_contained = 'Marry' not in tel
+print(is_not_contained) #True
+</pre>
+
+###色々な辞書の作り方
+
+####dict() タプル
+<pre>
+dic = dict([('dog', 1234), ('cat', 2345), ('mouse', 3456)])
+print(dic) # {'mouse': 3456, 'dog': 1234, 'cat': 2345}
+</pre>
+
+####dict() simple
+<pre>
+simple_dic = dict(dog=1234, cat=2345, mouse=3456)
+print(simple_dic) # {'mouse': 3456, 'dog': 1234, 'cat': 2345}
+</pre>
+
+###辞書内包表現
+<pre>
+inner_dic = {x: x**2 for x in (2, 4, 6)}
+print(inner_dic) # {2: 4, 4: 16, 6: 36}
+</pre>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
