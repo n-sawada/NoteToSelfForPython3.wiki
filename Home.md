@@ -137,12 +137,51 @@ inner_dic = {x: x**2 for x in (2, 4, 6)}
 print(inner_dic) # {2: 4, 4: 16, 6: 36}
 </pre>
 
+##ループテクニック
+
+###辞書：キー、バリューを取得する
+<pre>
+knights = {'gallahad': 'the pure', 'robin': 'the brave'}
+for key, value in knights.items():
+	print(key + ":" + value)
+# gallahad:the pure
+# robin:the brave
+</pre>
 
 
+###リスト：インデックスも取得する
+<pre>
+for i, v in enumerate(['tic', 'tac', 'toe']):
+	print(i, v)
+# 0 tic
+# 1 tac
+# 2 toe
+</pre>
+
+###２つのリストの要素を組み合わせる
+<pre>
+questions = ['name', 'quest', 'favorit color']
+answers = ['Miki', 'the holy grail', 'blue']
+
+for q, a in zip(questions, answers):
+	print('What is your {0}? It is {1}'.format(q, a))
+
+# What is your name? It is Miki
+# What is your quest? It is the holy grail
+# What is your favorit color? It is blue
+</pre>
 
 
-
-
+###逆順にループ
+<pre>
+for i in reversed(range(1, 10, 2)):
+	print(i)
+# 9
+# 7
+# 5
+# 3
+# 1
+</pre>
 
 
 
