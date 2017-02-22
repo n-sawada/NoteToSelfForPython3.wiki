@@ -158,6 +158,15 @@ for i, v in enumerate(['tic', 'tac', 'toe']):
 # 2 toe
 </pre>
 
+###リスト：値のみ取得する
+<pre>
+for i, v in enumerate(['tic', 'tac', 'toe']):
+    print(v)
+# tic
+# tac
+# toe
+</pre>
+
 ###２つのリストの要素を組み合わせる
 <pre>
 questions = ['name', 'quest', 'favorit color']
