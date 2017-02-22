@@ -77,6 +77,40 @@ print(x[0]) # ['a', 'b', 'c']
 print(x[0][1]) #'b'
 </pre>
 
+### リスト内包表記
+
+####要素をリストに追加
+#####better
+<pre>
+squares = [i**2 for i in range(10)]
+print(squares) #[0, 1, 4, 9, 16, 25, 36, 49, 64, 81]
+</pre>
+
+#####not good
+<pre>
+squares = []
+for i in range(10):
+	squares.append(i**2)
+print(squares)
+</pre>
+
+#### 条件に合った要素だけをリストに追加
+#####better
+<pre>
+li = [i for i in range(10) if not i % 2 == 0]
+print(li) #[1, 3, 5, 7, 9]
+</pre>
+
+#####not good
+<pre>
+li = []
+for i in range(10):
+	if i % 2 == 0:
+		continue
+	li.append(i)
+print(li)
+</pre>
+
 
 ##ディクショナリ mutable
 
