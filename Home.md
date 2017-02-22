@@ -246,7 +246,57 @@ for i, v in enumerate(items):
         break
 </pre>
 
+### バイナリサーチ
+#### オーダー(log(n))
+<pre>
+# base on paiza.io (https://paiza.io/projects/new)
+# input: 100, search: 8, test result: 0.03 sec.
+# input: 10,000, search: 400, test result: 0.04 sec.
+# input: 1,000,000, search: 1000, test result: 0.1 sec.
+
+import random, math
+
+items = [i for i in range(1000000)]
+s = int(input())
+
+low = 0
+high = len(items)
+
+if s < items[low] or items[high - 1] < s:
+    print("検索範囲外です")
+else:
+    while low != high:
+        center = math.floor((low + high) / 2)
+        if s < items[center]:
+            high = center - 1
+        elif items[center] < s:
+            low = center + 1
+        else:
+            break
+    print("見つけた! " + str(s))
+</pre>
 
 
+### バイナリサーチ（配列に同じ数が含まれている場合先頭の数の要素を返す）
+#### オーダー(log(n))
+<pre>
+import random, math
 
+items = [1,1,2,2,3,3,3,3,7]
 
+s = int(input())
+
+low = 0
+high = len(items)
+
+if s < items[low] or items[high - 1] < s:
+    print("検索範囲外です")
+else:
+    while low < high:
+        center = math.floor((low + high) / 2)
+        if items[center] < s:
+            low = center + 1
+        else:
+            high = center
+    print("見つけた! " + str(low))
+</pre>
