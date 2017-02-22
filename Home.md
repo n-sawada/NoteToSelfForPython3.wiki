@@ -1,0 +1,52 @@
+##文字列
+
+###特殊文字考慮
+<pre>
+print('C:\some\name') # \nで改行される
+print(r'C:\some\name') #C:\some\name
+</pre>
+
+###複数行
+<pre>
+print("""\
+	Usage: thingy [OPTIONS]
+	-h              Display ...
+	-H hostname     Hostname to ...
+""")
+# Usage: thingy [OPTIONS]
+# 	-h              Display ...
+# 	-H hostname     Hostname to ...
+</pre>
+
+###長い文字列の連結
+<pre>
+text = ('Put several '
+	'to have them')
+print(text)
+# Put several to have them
+</pre>
+
+###index, slicing
+<pre>
+word = "Python"
+print(word[0])   # P
+print(word[-2])  # o
+pirnt(word[0:2]) # Py
+print(word[:2])  # Py
+print(word[2:])  # thon
+
+#+---+---+---+---+---+---+
+# | P | y | t | h | o | n |
+# +---+---+---+---+---+---+
+# 0   1   2   3   4   5   6
+#-6  -5  -4  -3  -2  -1
+</pre>
+
+
+##配列（リスト）
+
+
+
+
+
+
