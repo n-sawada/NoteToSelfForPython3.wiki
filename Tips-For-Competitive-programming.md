@@ -4,6 +4,7 @@
 # coding: utf-8
 # Here your code !
 # 参考：https://www.codereading.com/algo_and_ds/algo/quick_sort.html
+# O(n^(2)-nlogn)
 
 def quicksort(seq):
     if len(seq) < 1:
