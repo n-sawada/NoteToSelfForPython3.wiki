@@ -50,10 +50,17 @@ squares = [1, 4, 9, 16, 25]
 print(squares[0]) #1
 </pre>
 
-###スライス表記
+###要素取得
 <pre>
+print(squares[1]) #4
 print(squares[-1]) #25
 print(squares[-3]) #9
+</pre>
+
+###スライス表記
+<pre>
+
+print(squares[0:2]) # [1, 4] ※[i:j] i番目の要素を含めてj個連続した要素を取得する
 </pre>
 
 ###新しいリスト返す
