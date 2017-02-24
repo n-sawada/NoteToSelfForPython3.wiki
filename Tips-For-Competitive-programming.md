@@ -1,3 +1,38 @@
+### ソート
+#### クイックソート
+<pre>
+# coding: utf-8
+# Here your code !
+# 参考：https://www.codereading.com/algo_and_ds/algo/quick_sort.html
+
+def quicksort(seq):
+    if len(seq) < 1:
+        return seq
+    
+    pivot = seq[0]
+    left = []
+    right = []
+    
+    for i, item in enumerate(seq):
+        if i == 0:
+            continue
+        
+        if item < pivot:
+            left.append(item)
+        else:
+            right.append(item)
+    
+    left = quicksort(left)
+    right = quicksort(right)
+    
+    center = [pivot]
+    
+    return left + center + right
+
+seq = [i for i in list(input())]  # e.g., 11281293218934
+print(quicksort(seq))
+</pre>
+    
 ### スタック
 #### かっこ対応チェックプログラム
 <pre>
