@@ -93,3 +93,27 @@ for i, v in enumerate(s):
 if i == len(s) - 1 and len(list) == 0:
     print("かっこの対応OK, もしくはかっこなし")
 </pre>
+
+
+### 重複組合せ
+#### 開き直り数
+<pre>
+# coding: utf-8
+# Here your code !
+
+import itertools 
+
+elements = [i**i for i in range(10)] #[1, 1, 4, 27, 256, 3125, 46656, 823543, 16777216, 387420489]
+elements[0] = 0 # リスト０番目を修正
+
+for i in range(1,11):
+    combination = list(itertools.combinations_with_replacement(range(10),i))
+
+    for j in combination:
+        
+        summary = sum([elements[x] for x in j])
+        compare = tuple(map(int,sorted(list(str(summary)))))
+        
+        if compare == j:
+        	print(summary)
+</pre>
