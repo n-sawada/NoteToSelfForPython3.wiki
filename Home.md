@@ -118,6 +118,12 @@ for i in range(10):
 print(li)
 </pre>
 
+###index検索
+<pre>
+x = [3,8,4,0,2,1]
+if 4 in x: #そもそも値が存在しないとx.index（）でエラーとなるため存在チェックしている
+    print(x.index(4)) # 2
+</pre>
 
 ##ディクショナリ mutable
 
