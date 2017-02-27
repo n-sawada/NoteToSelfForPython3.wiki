@@ -342,3 +342,48 @@ else:
             high = center
     print("見つけた! " + str(low))
 </pre>
+
+### 関数定義
+####デフォルト値、キーワード渡しで可変個の引数、チェーンメソッドの簡略表現できる
+<pre>
+def test_method(a=True, b=False, c=True):
+    if a:
+        print("a")
+    else:
+        print("not a")
+        
+    if b:
+        print("b")
+    else:
+        print("not b")
+    if c:
+        print("c")
+    else:
+        print("not c")
+
+print(test_method()) # a, not b, c
+print("----")
+print(test_method(a=False)) # not a, not b, c
+print("----")
+print(test_method(b=True)) # a, b, c
+</pre>
+
+####ミュータブルなオブジェクトを引数にした場合に気をつけること
+
+<pre>
+def function(n, list1, list2):
+    n = n + 1
+    list1.append(3)
+    list2 = [4, 5, 6]
+
+x = 5
+y = [1, 2]
+z = [4, 5]
+function(x, y, z)
+
+print(x, y, z) # 5, [1, 2, 3], [4, 5]
+</pre>
+
+* xはイミュータブルだから変化なし
+* yはyが参照している実際のリストが変更されたため変化している
+* zは, function関数内でlist2が[4, 5, 6]を新しい参照先に設定されたたため、変化なし
