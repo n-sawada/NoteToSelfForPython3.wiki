@@ -125,6 +125,35 @@ if 4 in x: #そもそも値が存在しないとx.index（）でエラーとな�
     print(x.index(4)) # 2
 </pre>
 
+###浅いコピーと深いコピー
+####浅いコピーではmutableなコピー先自体が変化すると参照切れる。また、コピー先のリスト要素を変更するとコピー元も影響を受ける。一方、深いコピーは厳密に要素までコピーするためコピー元に影響しない。
+<pre>
+original_shallow = [[0], 1]
+shallow = original_shallow[:]
+
+print(shallow) #[[0], 1]
+print(original_shallow) #[[0], 1]
+
+shallow[1] = 2
+print(shallow) #[[0], 2]
+print(original_shallow) #[[0], 1]
+
+shallow[0][0] = 'shallow'
+print(shallow) #[['shallow'], 2]
+print(original_shallow) #[['shallow'], 1]
+
+import copy
+original_deep = [[0], 1]
+deep = copy.deepcopy(original_deep)
+
+print(deep) #[[0], 1]
+print(original_deep) #[[0], 1]
+deep[0][0] = 'deep'
+print(deep) #[['deep'], 1]
+print(original_deep) #[[0], 1]
+</pre>
+
+
 ##ディクショナリ mutable
 
 ###追加
