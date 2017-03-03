@@ -117,3 +117,32 @@ for i in range(1,11):
         if compare == j:
         	print(summary)
 </pre>
+
+### りんご10個を３人で分けるパターン
+<pre>
+tatal = 0
+pattern = 0;
+for i in range(10):
+    for j in range(10):
+        for k in range(10):
+            tatal = i + j + k
+            if tatal == 10:
+                pattern += 1
+print(pattern)
+</pre>
+
+### りんごM個をN人え分けるパターン
+##### for文の限界->深さ優先検索
+<pre>
+def dfs(M, N): # M:🍎の数、N:人数
+    
+    if N == 1:
+        return 1
+        
+    pattern = 0
+    for i in range(M+1):
+        pattern += dfs(M-i, N-1)
+    return pattern
+
+print(dfs(10,3))
+</pre>
