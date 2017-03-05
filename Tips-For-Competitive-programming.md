@@ -131,7 +131,7 @@ for i in range(10):
 print(pattern)
 </pre>
 
-### りんごM個をN人え分けるパターン
+### りんごM個をN人に分けるパターン
 ##### for文の限界->深さ優先検索
 <pre>
 def dfs(M, N): # M:🍎の数、N:人数
@@ -146,3 +146,47 @@ def dfs(M, N): # M:🍎の数、N:人数
 
 print(dfs(10,3))
 </pre>
+
+### 手紙の出し方
+##### 深さ優先検索
+<pre>
+# coding: utf-8
+# Here your code !
+
+#http://arc009.contest.atcoder.jp/tasks/arc009_3
+
+def letter(pos, used, wrong_rest):
+    
+    N = 4
+    # K = 1
+    
+    if pos == N:
+        print("wrong_rest", wrong_rest)
+        print("used", used)
+        if wrong_rest == 0:
+            return 1
+        return 0
+
+    pattern = 0
+    
+    for i in range(N):
+        if used[i]:
+            continue
+        
+        used[i] = True
+        print(i, pos)
+        next_wrong_rest = wrong_rest
+        
+        if i is not pos:
+            next_wrong_rest -= 1
+        
+        pattern += letter(pos+1, used, next_wrong_rest)
+        used[i] = False
+
+    return pattern
+
+N = 4
+used = [False for i in range(N)]
+print (letter(0,used,3))
+</pre>
+
