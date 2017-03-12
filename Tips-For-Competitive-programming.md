@@ -190,3 +190,55 @@ used = [False for i in range(N)]
 print (letter(0,used,3))
 </pre>
 
+
+### 迷路最短経路
+##### 幅優先探索
+<pre>
+# -*- coding: utf-8 -*-
+"""
+Spyder Editor
+This is a temporary script file.
+http://abc007.contest.atcoder.jp/tasks/abc007_3
+"""
+from collections import deque
+
+r, c = [int(i) for i in input().split()] # size of labylinth
+sx, sy = [int(i) for i in input().split()] # start position
+ex, ey = [int(i) for i in input().split()] # end position
+ 
+labyrinth = []
+for _ in range(r):
+    labyrinth.append((input()))
+
+history = []
+
+q = deque()
+
+
+labyrinth[sx][sy]
+history = [[-1] * c for _ in range(c)]
+
+def sample(x, y):
+    q.append((x,y))
+    while q:
+        
+        a, b = q.popleft()
+    
+        for (dx, dy) in [(-1, 0), (0, -1), (1, 0), (0, 1)]: # left, top, right, bottom
+            
+            cx, cy = a+dx, b+dy
+
+            if cx == 0 or cx == r or cy == 0 or cy == c:
+                continue
+            if labyrinth[cx][cy] is "#":
+                continue
+            if history[cx][cy] is not -1:
+                continue
+            
+            q.append((cx, cy))
+            history[cx][cy] = history[a][b] + 1
+
+history[sx-1][sy-1] = 0
+sample(sx-1, sy-1)
+print(history[ex-1][ey-1])
+</pre>
