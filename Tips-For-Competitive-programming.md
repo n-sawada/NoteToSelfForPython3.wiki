@@ -273,3 +273,7 @@ for i in range(0, N):
 print(L)
 print(L[N-1])
 </pre>
+
+### 演習課題  
+#### [D - 三角パズル](http://wupc2012.contest.atcoder.jp/tasks/wupc2012_4)
+#### [動的計画法ドリル（DP）](http://tdpc.contest.atcoder.jp/)
