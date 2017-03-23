@@ -249,12 +249,12 @@ print(history[ex-1][ey-1])
 <pre>
 # coding: utf-8
 # Here your code !
-
+"""
 http://wupc2nd.contest.atcoder.jp/tasks/wupc_02
+"""
 
 N = int(input())
 S = input()
-
 w = 3
 
 L = [ 99 for _ in range(N)]
@@ -264,16 +264,11 @@ for i in range(0, N):
     for j in range(1, w+1):
         if i < j:
             break
-        
-        print("w", j)
-        print("L[i]",L[i])
-        print("L[i-w]", L[i-w])
-        print("min", min(L[i], L[i-j]))
         L[i] = min(L[i], L[i-j])
     
     if S[i] == 'x':
         L[i] += 1
 
-        
+print(L)
 print(L[N-1])
 </pre>
