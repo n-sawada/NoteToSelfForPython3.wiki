@@ -250,6 +250,7 @@ print(history[ex-1][ey-1])
 # coding: utf-8
 # Here your code !
 """
+動的計画法：「ある地点にたどり着くまでにいくつの数字を獲得できたか」
 http://wupc2nd.contest.atcoder.jp/tasks/wupc_02
 """
 
