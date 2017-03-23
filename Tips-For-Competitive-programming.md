@@ -277,3 +277,5 @@ print(L[N-1])
 ### 演習課題  
 #### [D - 三角パズル](http://wupc2012.contest.atcoder.jp/tasks/wupc2012_4)
 #### [動的計画法ドリル（DP）](http://tdpc.contest.atcoder.jp/)
+#### [AtCoder Typical Contest 001](http://atc001.contest.atcoder.jp/)
+#### [AtCoder Typical Contest 002](http://atc002.contest.atcoder.jp/)
